@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.winterstudio.evensteven",
+      "sha256_cert_fingerprints": [
+        "2D:62:42:E8:48:C0:1D:18:42:2D:E3:30:5D:53:D4:BB:09:B1:BA:D0:63:FD:D7:19:F1:02:42:18:58:A8:94:09",
+        "44:38:77:FE:5E:13:B0:8C:22:52:ED:BC:39:4F:BB:FD:FC:A8:56:8D:81:2B:6E:7E:1C:56:0B:F0:B8:3A:8C:6F"
+      ]
+    }
+  }
+]
