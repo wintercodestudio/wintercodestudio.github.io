@@ -1,11 +1,11 @@
 {
-    "name": "evensteven",
-    "short_name": "evensteven",
+    "name": "Even Steven",
+    "short_name": "Even Steven",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0E6E85",
+    "theme_color": "#0E6E85",
+    "description": "Split bills with your squad.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
