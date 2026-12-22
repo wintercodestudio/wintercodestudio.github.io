@@ -26259,7 +26259,7 @@ asa:function asa(){},
 aul:function aul(){},
 Ne:function Ne(){this.d=$
 this.c=this.a=null},
-pq(a,b,c){return new A.Dw(b,c,a,new A.aaj(null,null,1/0,56),null)},
+pq(a,b,c,d){return new A.Dw(c,b,d,a,new A.aaj(null,null,1/0,56),null)},
 bgV(a,b){var s=A.b3U(a).as
 if(s==null)s=56
 return s+0},
@@ -26269,12 +26269,13 @@ _.e=a
 _.f=b
 _.a=c
 _.b=d},
-Dw:function Dw(a,b,c,d,e){var _=this
+Dw:function Dw(a,b,c,d,e,f){var _=this
 _.c=a
-_.e=b
-_.f=c
-_.fy=d
-_.a=e},
+_.d=b
+_.e=c
+_.f=d
+_.fy=e
+_.a=f},
 agY:function agY(a,b){this.a=a
 this.b=b},
 Lz:function Lz(){var _=this
@@ -58355,7 +58356,7 @@ s=A.aZp(new A.an6(f,a))
 k=A.ai(f.f==null?d.gkC():d.gk7(),e,e,e,e,e,e,e,e)
 j=A.b([],t.p)
 if(o!=null)j.push(A.nF(e,e,e,B.Sj,e,e,new A.an7(f,a,d,b),e,e,e,d.ghI()))
-return A.og(A.pq(j,s,k),new A.cZ(B.dz,e,e,new A.d9(B.hk,l,e),e),e,e)}}
+return A.og(A.pq(j,!0,s,k),new A.cZ(B.dz,e,e,new A.d9(B.hk,l,e),e),e,e)}}
 A.an5.prototype={
 $1(a){return a.a===this.a.f&&!a.ax},
 $S:243}
@@ -58778,7 +58779,7 @@ return A.v($async$oh,r)},
 M(a){var s,r,q,p,o=this,n=null,m=A.bA(a,B.ak,t.J)
 m.toString
 s=o.y
-r=A.pq(n,n,A.ai(m.gkq(),n,n,n,n,n,n,n,n))
+r=A.pq(n,!0,n,A.ai(m.gkq(),n,n,n,n,n,n,n,n))
 q=A.b([],t.p)
 if(s==null)B.b.N(q,o.alf(m))
 else B.b.N(q,o.aub(m,s))
@@ -58883,7 +58884,7 @@ o.toString
 s=A.I(a).ax
 r=s.rx
 q=A.f2(p,p,r==null?s.k3:r,p,p,p,p,p,p,p,p,p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p)
-s=A.pq(p,p,A.ai(o.gkT(),p,p,p,p,p,p,p,p))
+s=A.pq(p,!0,p,A.ai(o.gkT(),p,p,p,p,p,p,p,p))
 r=A.b([A.fJ(!1,p,p,p,!0,p,p,!0,p,B.Sn,p,p,p,p,p,!1,p,p,p,p,p,p,A.ai(o.gkS(),p,p,p,p,p,p,p,p),p,p,p),A.fJ(!1,p,p,p,!0,p,p,!0,p,B.Sr,p,p,p,p,p,!1,p,p,p,p,p,p,A.ai(o.gkR(),p,p,p,p,p,p,p,p),p,p,p),B.cz],t.p)
 r.push(A.ai(o.gkU(),p,p,p,p,q,p,p,p))
 return A.og(s,A.eT(new A.d9(B.mM,A.yQ(r,B.cb,p,!1),p),p,p),p,p)}}
@@ -58951,7 +58952,7 @@ s=b.d_($.ago(),t.T)
 r=b.d_($.bg9(),t.gu).gq()
 q=b.d_($.b3j(),t.yQ)
 p=new A.aDn(s,b)
-o=A.pq(i,i,A.ai(h.gfO(),i,i,i,i,i,i,i,i))
+o=A.pq(i,!0,i,A.ai(h.gfO(),i,i,i,i,i,i,i,i))
 n=A.b([new A.bk(B.nM,A.ai(h.gkr(),i,i,i,i,A.I(a).ok.x,i,i,i),i),p.$2(i,h.gjw())],t.p)
 for(m=0;m<15;++m){l=B.xO[m].a
 k=B.bU.h(0,l)
@@ -59015,7 +59016,7 @@ o=r.d_($.pg().$1(k),t.MR).gq()
 n=o==null?B.ZP:A.bvT(A.b1S(o))
 r=new A.aT0(p,j)
 m=new A.aT_(q,s)
-return A.og(A.pq(l,A.aZp(new A.aSW(a,k)),A.ai(j.giz(),l,l,l,l,l,l,l,l)),A.b8a(new A.aSX(n,j,r,m,new A.aSY(this,a,j,r,m,q,k)),k),l,l)}}
+return A.og(A.pq(l,!0,A.aZp(new A.aSW(a,k)),A.ai(j.giz(),l,l,l,l,l,l,l,l)),A.b8a(new A.aSX(n,j,r,m,new A.aSY(this,a,j,r,m,q,k)),k),l,l)}}
 A.aT0.prototype={
 $1(a){var s=this.a
 if(s==null)s=null
@@ -59326,7 +59327,7 @@ m=A.b([],n)
 p=!p
 if(p)m.push(A.nF(l,l,l,B.Sk,l,l,new A.aTe(a,r),l,l,l,j.gj1()))
 if(p)m.push(new A.a21(k,l))
-q=A.pq(m,q,o)
+q=A.pq(m,!0,q,o)
 o=A.b8a(new A.aTf(r),k)
 return A.og(q,o,!p||s.d_($.b3x().$1(k),t.y)?l:A.lj(!0,A.eB(A.b([new A.bk(B.cb,A.dz(A.ns(A.ai(j.gjz(),l,l,l,l,l,l,l,l),new A.aTg(a,k)),l,1/0),l),B.qO],n),B.a8,B.Y,B.b7),B.a3,!0),l)}}
 A.aTd.prototype={
@@ -59528,7 +59529,7 @@ M(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=A.bA(a,B.ak,t.J)
 g.toString
 if(i.z==null){$.Z.toString
 s=$.aZ().f.f
-i.z=A.btI(s.length===0?B.a26:B.b.ga8(s))}s=A.pq(h,h,A.ai(g.gim(),h,h,h,h,h,h,h,h))
+i.z=A.btI(s.length===0?B.a26:B.b.ga8(s))}s=A.pq(h,!0,h,A.ai(g.gim(),h,h,h,h,h,h,h,h))
 r=i.w
 q=t.VS
 p=A.b([new A.nO(60,h)],q)
@@ -59627,7 +59628,7 @@ p=A.b([],q)
 o=J.aq(s)
 if(o.gce(s))p.push(A.j1(A.ai(m.gj3(),n,n,n,n,n,n,n,n),n,n,new A.aqw(a),n,n))
 p.push(A.nF(n,n,n,B.Sp,n,n,new A.aqx(a),n,n,n,m.gfO()))
-r=A.pq(p,n,r)
+r=A.pq(p,!1,n,r)
 q=A.b([B.tO],q)
 if(this.e)q.push(B.qO)
 q=A.eB(q,B.a8,B.Y,B.b7)
@@ -61117,15 +61118,15 @@ gih(){return"Ki\u015fi ekle"},
 gky(){return"Bu \xf6deme kaydedilsin mi?"}}
 A.RV.prototype={
 giN(){return"Even Steven"},
-gim(){return"Squad m\u1edbi"},
-gj1(){return"M\u1eddi v\xe0o squad"},
+gim(){return"Nh\xf3m m\u1edbi"},
+gj1(){return"M\u1eddi v\xe0o nh\xf3m"},
 gj3(){return"V\xe0o b\u1eb1ng m\xe3"},
-gkF(){return"Ch\u01b0a c\xf3 squad n\xe0o"},
-gkE(){return"T\u1ea1o squad cho nh\xf3m c\u1ee7a b\u1ea1n, ho\u1eb7c v\xe0o m\u1ed9t squad b\u1eb1ng m\xe3 m\u1eddi."},
+gkF(){return"Ch\u01b0a c\xf3 nh\xf3m n\xe0o"},
+gkE(){return"T\u1ea1o nh\xf3m c\u1ee7a b\u1ea1n, ho\u1eb7c v\xe0o m\u1ed9t nh\xf3m b\u1eb1ng m\xe3 m\u1eddi."},
 gjF(){return"\u0111\u01b0\u1ee3c nh\u1eadn l\u1ea1i"},
 gjH(){return"b\u1ea1n n\u1ee3"},
 gjJ(){return"\u0111\xe3 c\xe2n b\u1eb1ng"},
-gjr(){return"T\xean squad"},
+gjr(){return"T\xean nh\xf3m"},
 gjR(){return"Ti\u1ec1n t\u1ec7"},
 gjh(){return"T\xecm ti\u1ec1n t\u1ec7"},
 gje(){return"T\xean c\u1ee7a b\u1ea1n"},
@@ -61135,10 +61136,10 @@ gjy(){return"Th\xeam m\u1ed9t t\xean n\u1eefa"},
 gjQ(){return"T\u1ea1o"},
 gj8(){return"B\u1ea1n \u0111ang ngo\u1ea1i tuy\u1ebfn. H\xe3y k\u1ebft n\u1ed1i m\u1ea1ng r\u1ed3i th\u1eed l\u1ea1i."},
 gi3(){return"\u0110\xe3 c\xf3 l\u1ed7i x\u1ea3y ra. Vui l\xf2ng th\u1eed l\u1ea1i."},
-gkq(){return"V\xe0o m\u1ed9t squad"},
+gkq(){return"V\xe0o m\u1ed9t nh\xf3m"},
 gj0(){return"M\xe3 m\u1eddi"},
-gkh(){return"T\xecm squad"},
-gjs(){return"Kh\xf4ng t\xecm th\u1ea5y squad"},
+gkh(){return"T\xecm nh\xf3m"},
+gjs(){return"Kh\xf4ng t\xecm th\u1ea5y nh\xf3m"},
 gl8(){return"B\u1ea1n l\xe0 ai?"},
 gl9(){return"Ch\u1ea1m v\xe0o t\xean c\u1ee7a b\u1ea1n \u0111\u1ec3 ti\u1ebfp t\u1ee5c. N\u1ebfu ch\u01b0a c\xf3 t\xean, h\xe3y t\u1ef1 th\xeam."},
 gkI(){return"T\xf4i kh\xf4ng c\xf3 trong danh s\xe1ch"},
@@ -61151,7 +61152,7 @@ gjj(){return"Chia s\u1ebb"},
 gkx(){return"\u0110\xe3 sao ch\xe9p li\xean k\u1ebft"},
 kA(a){var s=null
 return A.i8(a,s,this.a,s,s,""+a+" th\xe0nh vi\xean",s,s)},
-gjt(){return"Squad n\xe0y kh\xf4ng c\xf2n kh\u1ea3 d\u1ee5ng"},
+gjt(){return"Nh\xf3m n\xe0y kh\xf4ng c\xf2n kh\u1ea3 d\u1ee5ng"},
 gkV(){return"X\xf3a kh\u1ecfi danh s\xe1ch"},
 gkZ(){return"Ti\xeau \u0111\u1ec1"},
 gjD(){return"S\u1ed1 ti\u1ec1n"},
@@ -61172,7 +61173,7 @@ giz(){return"Thanh to\xe1n"},
 gjK(){return"S\u1ed1 d\u01b0"},
 gkD(){return"Ch\u01b0a c\xf3 kho\u1ea3n chi n\xe0o"},
 gjW(){return"X\xf3a kho\u1ea3n chi n\xe0y?"},
-gjV(){return"Kho\u1ea3n chi s\u1ebd bi\u1ebfn m\u1ea5t v\u1edbi m\u1ecdi ng\u01b0\u1eddi trong squad."},
+gjV(){return"Kho\u1ea3n chi s\u1ebd bi\u1ebfn m\u1ea5t v\u1edbi m\u1ecdi ng\u01b0\u1eddi trong nh\xf3m."},
 gkn(){return"Nh\u1eadp s\u1ed1 ti\u1ec1n l\u1edbn h\u01a1n 0."},
 gkc(){return"Kh\xf4ng t\xecm th\u1ea5y kho\u1ea3n chi n\xe0y"},
 gkJ(){return"Ch\u01b0a \u0111\u1ed3ng b\u1ed9"},
@@ -61192,20 +61193,20 @@ gjw(){return"Theo h\u1ec7 th\u1ed1ng"},
 gkP(){return"Ch\xednh s\xe1ch quy\u1ec1n ri\xeang t\u01b0"},
 gkO(){return"L\u1ef1a ch\u1ecdn quy\u1ec1n ri\xeang t\u01b0"},
 jE(a){return"Phi\xean b\u1ea3n "+a},
-gjX(){return"Xo\xe1 d\u1eef li\u1ec7u c\u1ee7a t\xf4i / r\u1eddi m\u1ecdi squad"},
-gk5(){return"R\u1eddi m\u1ecdi squad?"},
-gjY(){return"B\u1ea1n s\u1ebd r\u1eddi m\u1ecdi squad tr\xean m\xe1y n\xe0y v\xe0 t\xe0i kho\u1ea3n \u1ea9n danh c\u1ee7a b\u1ea1n s\u1ebd b\u1ecb xo\xe1. C\xe1c kho\u1ea3n chi b\u1ea1n \u0111\xe3 th\xeam v\u1eabn \u0111\u01b0\u1ee3c gi\u1eef l\u1ea1i cho t\u1eebng squad."},
+gjX(){return"Xo\xe1 d\u1eef li\u1ec7u c\u1ee7a t\xf4i / r\u1eddi m\u1ecdi nh\xf3m"},
+gk5(){return"R\u1eddi m\u1ecdi nh\xf3m?"},
+gjY(){return"B\u1ea1n s\u1ebd r\u1eddi m\u1ecdi nh\xf3m tr\xean m\xe1y n\xe0y v\xe0 t\xe0i kho\u1ea3n \u1ea9n danh c\u1ee7a b\u1ea1n s\u1ebd b\u1ecb xo\xe1. C\xe1c kho\u1ea3n chi b\u1ea1n \u0111\xe3 th\xeam v\u1eabn \u0111\u01b0\u1ee3c gi\u1eef l\u1ea1i cho t\u1eebng nh\xf3m."},
 gk_(){return"B\u1ea1n ch\u1eafc ch\u1ee9?"},
-gk0(){return"Kh\xf4ng th\u1ec3 ho\xe0n t\xe1c. C\xe1c kho\u1ea3n chi v\u1eabn \u1edf l\u1ea1i v\u1edbi squad; ch\u1ec9 li\xean k\u1ebft c\u1ee7a b\u1ea1n v\u1edbi squad b\u1ecb xo\xe1."},
+gk0(){return"Kh\xf4ng th\u1ec3 ho\xe0n t\xe1c. C\xe1c kho\u1ea3n chi v\u1eabn \u1edf l\u1ea1i v\u1edbi nh\xf3m; ch\u1ec9 li\xean k\u1ebft c\u1ee7a b\u1ea1n v\u1edbi nh\xf3m b\u1ecb xo\xe1."},
 gjM(){return"Ti\u1ebfp t\u1ee5c"},
-gku(){return"R\u1eddi squad"},
-gkw(){return"R\u1eddi squad n\xe0y?"},
-gkv(){return"Squad s\u1ebd bi\u1ebfn m\u1ea5t kh\u1ecfi m\xe1y n\xe0y. C\xe1c kho\u1ea3n chi v\u1eabn \u1edf l\u1ea1i v\u1edbi squad v\xe0 b\u1ea1n c\xf3 th\u1ec3 tham gia l\u1ea1i b\u1eb1ng m\xe3 m\u1eddi."},
+gku(){return"R\u1eddi nh\xf3m"},
+gkw(){return"R\u1eddi nh\xf3m n\xe0y?"},
+gkv(){return"Nh\xf3m s\u1ebd bi\u1ebfn m\u1ea5t kh\u1ecfi m\xe1y n\xe0y. C\xe1c kho\u1ea3n chi v\u1eabn \u1edf l\u1ea1i v\u1edbi nh\xf3m v\xe0 b\u1ea1n c\xf3 th\u1ec3 tham gia l\u1ea1i b\u1eb1ng m\xe3 m\u1eddi."},
 gkt(){return"R\u1eddi"},
 gj7(){return"Th\xe0nh vi\xean"},
 gjb(){return"Hu\u1ef7 li\xean k\u1ebft t\xean"},
 l4(a){return"Hu\u1ef7 li\xean k\u1ebft "+a+"?"},
-gl3(){return"C\xe1c m\xe1y \u0111ang li\xean k\u1ebft v\u1edbi t\xean n\xe0y s\u1ebd kh\xf4ng c\xf2n th\u1ea5y squad. Sau \u0111\xf3 ai c\u0169ng c\xf3 th\u1ec3 nh\u1eadn l\u1ea1i t\xean n\xe0y."},
+gl3(){return"C\xe1c m\xe1y \u0111ang li\xean k\u1ebft v\u1edbi t\xean n\xe0y s\u1ebd kh\xf4ng c\xf2n th\u1ea5y nh\xf3m. Sau \u0111\xf3 ai c\u0169ng c\xf3 th\u1ec3 nh\u1eadn l\u1ea1i t\xean n\xe0y."},
 gjZ(){return"Xo\xe1 d\u1eef li\u1ec7u c\u1ee7a t\xf4i"},
 gkB(){return"Th\xeam"},
 gjG(){return"\u0111\u01b0\u1ee3c nh\u1eadn l\u1ea1i"},
@@ -61215,13 +61216,13 @@ gkQ(){return"Pro"},
 gkd(){return"Xu\u1ea5t CSV"},
 gkT(){return"Even Steven Pro"},
 gkS(){return"Kh\xf4ng c\xf3 qu\u1ea3ng c\xe1o tr\xean m\xe1y n\xe0y"},
-gkR(){return"Xu\u1ea5t CSV cho m\u1ecdi squad b\u1ea1n tham gia, hi\u1ec7n t\u1ea1i v\xe0 sau n\xe0y"},
+gkR(){return"Xu\u1ea5t CSV cho m\u1ecdi nh\xf3m b\u1ea1n tham gia, hi\u1ec7n t\u1ea1i v\xe0 sau n\xe0y"},
 gkU(){return"Pro \u0111\u01b0\u1ee3c m\u1edf kh\xf3a khi mua trong \u1ee9ng d\u1ee5ng Android"},
 gja(){return"Th\u1eed l\u1ea1i"},
-gkG(){return"B\u1ea1n kh\xf4ng c\xf2n trong squad n\xe0y"},
+gkG(){return"B\u1ea1n kh\xf4ng c\xf2n trong nh\xf3m n\xe0y"},
 gkH(){return"V\xe0o l\u1ea1i \u0111\u1ec3 xem c\xe1c kho\u1ea3n chi v\xe0 s\u1ed1 d\u01b0."},
-gkp(){return"V\xe0o l\u1ea1i squad"},
-gl5(){return"\u0110\xe2y l\xe0 t\xean c\u1ee7a ch\xednh b\u1ea1n. B\u1ea1n s\u1ebd m\u1ea5t quy\u1ec1n xem squad n\xe0y cho \u0111\u1ebfn khi nh\u1eadn l\u1ea1i t\xean."},
+gkp(){return"V\xe0o l\u1ea1i nh\xf3m"},
+gl5(){return"\u0110\xe2y l\xe0 t\xean c\u1ee7a ch\xednh b\u1ea1n. B\u1ea1n s\u1ebd m\u1ea5t quy\u1ec1n xem nh\xf3m n\xe0y cho \u0111\u1ebfn khi nh\u1eadn l\u1ea1i t\xean."},
 gih(){return"Th\xeam ng\u01b0\u1eddi"},
 gky(){return"Ghi l\u1ea1i kho\u1ea3n tr\u1ea3 n\xe0y?"}}
 A.RW.prototype={
@@ -98711,7 +98712,7 @@ return A.bb(s,s,s,this.$ti.i("i2<1>").a(this.c).x,!1,s,s,!1,s,!0,s,s,s,s,s,s,s,s
 ro(a,b,c,d){return this.$ti.i("i2<1>").a(this.c).CW.$4(a,b,c,d)}}
 A.uQ.prototype={}
 A.yZ.prototype={
-M(a){var s=null,r=A.pq(s,s,B.agF),q=this.c
+M(a){var s=null,r=A.pq(s,!0,s,B.agF),q=this.c
 q=q==null?s:"GoException: "+q.a
 return A.og(r,A.eT(A.eB(A.b([A.b7R(q==null?"page not found":q,s,s),A.j1(B.agE,s,s,new A.aui(a),s,s)],t.p),B.a8,B.fE,B.aQ),s,s),s,s)}}
 A.aui.prototype={
@@ -101586,7 +101587,7 @@ a1=b8.ghg()
 if(a1==null){s=b9.ghg()
 a1=s==null?b5:s.cP(g)}s=b4.a
 a2=s.c
-if(a2==null)if(q===!0){s=d.a
+if(a2==null&&s.d)if(q===!0){s=d.a
 a2=new A.VJ(B.abB,b5,b5,b5,B.Qy,b5,b5,b5,b5,b5,A.yo(b5,b5,b5,b5,b5,b5,b5,b5,b5,b5,s==null?24:s,b5,b5,b5,b5,b5,b5),b5)}else{if(p)s=b5
 else s=c1.gRm()||c1.dm$>0
 if(s===!0)a2=o===!0?B.OM:B.M0}if(a2!=null){if(d.k(0,b9.goV()))a3=b7
